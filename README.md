@@ -6,8 +6,8 @@
 
 <a href="https://samabbott.co.uk">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://samabbott.co.uk/images/outbreak-dark.gif">
-    <img src="https://samabbott.co.uk/images/outbreak.gif" alt="A simulated outbreak as data come in, with sampled nowcast and forecast trajectories for reported cases, the infections and reproduction number they imply, and a map of introductions" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://samabbott.co.uk/images/outbreak-dark.webp">
+    <img src="https://samabbott.co.uk/images/outbreak.webp" alt="A simulated outbreak as data come in, with sampled nowcast and forecast trajectories for reported cases, the infections and reproduction number they imply, and a map of introductions" width="100%">
   </picture>
 </a>
 
